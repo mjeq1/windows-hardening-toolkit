@@ -15,10 +15,6 @@
   <img src="https://img.shields.io/badge/Admin-required-EF4444" alt="Administrator required">
 </p>
 
-<p align="center">
-  <img src="assets/banner.png" alt="Windows Hardening Toolkit banner">
-</p>
-
 ## Overview
 
 Windows Hardening Toolkit is a collection of PowerShell scripts that reduce the attack surface of Windows 10 and Windows 11 systems. It focuses on privacy, telemetry, unnecessary tracking services, scheduled tasks, Office telemetry, Microsoft Defender, Windows Firewall and optional network hardening.
@@ -178,8 +174,7 @@ The summary at the end shows the number of applied, skipped and failed actions. 
 ```text
 windows-hardening-toolkit/
 ├── assets/
-│   ├── banner.png
-│   └── logo.png
+│   ├── logo.png
 ├── harden.ps1
 ├── privacy_hardener.ps1
 ├── .gitignore
@@ -188,7 +183,7 @@ windows-hardening-toolkit/
 
 - `harden.ps1`: main script with all hardening sections and options.
 - `privacy_hardener.ps1`: compatibility entry point that calls `harden.ps1`.
-- `assets/`: logo and banner used in this README.
+- `assets/`: logo used in this README.
 
 ## Notes
 
